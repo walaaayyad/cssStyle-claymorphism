@@ -38,7 +38,6 @@ transformation is easy to compare.
 - Inset shadows for a soft, pressed-in appearance.
 - Blue-to-purple gradient login button with a subtle glow.
 - Rounded, raised social sign-in buttons.
-- Floating decorative shapes and gentle motion.
 - Smooth hover and focus interactions.
 
 ## 🧩 Login Form Content
