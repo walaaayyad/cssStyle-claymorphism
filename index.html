@@ -4,14 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS Makeover · From Traditional Login to 3D Claymorphism</title>
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <!-- Font Awesome 6 Free CDN for consistent UI & brand icons -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
@@ -217,72 +215,6 @@
                     <circle cx="12" cy="7.5" r="3.5" />
                     <path d="M5 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5v1H5v-1z" />
                     </svg>
-
-                    <!--
-                    <svg
-                      width="62"
-                      height="62"
-                      viewBox="0 0 80 80"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <defs>
-                        <!- Top Pearl-White Sculpted Ribbon 
-                        <linearGradient
-                          id="ribbonPearl"
-                          x1="36"
-                          y1="8"
-                          x2="62"
-                          y2="38"
-                          gradientUnits="userSpaceOnUse"
-                        >
-                          <stop offset="0%" stop-color="#FFFFFF" />
-                          <stop offset="58%" stop-color="#E6EEFF" />
-                          <stop offset="100%" stop-color="#9EB7F5" />
-                        </linearGradient>
-                        <!- Middle Electric Cyan-to-Royal-Blue Ribbon ->
-                        <linearGradient
-                          id="ribbonMidBlue"
-                          x1="22"
-                          y1="20"
-                          x2="60"
-                          y2="56"
-                          gradientUnits="userSpaceOnUse"
-                        >
-                          <stop offset="0%" stop-color="#60A5FA" />
-                          <stop offset="48%" stop-color="#2563EB" />
-                          <stop offset="100%" stop-color="#1D4ED8" />
-                        </linearGradient>
-                        <!- Bottom Deep Cobalt-to-Azure Ribbon ->
-                        <linearGradient
-                          id="ribbonDeepBlue"
-                          x1="18"
-                          y1="36"
-                          x2="48"
-                          y2="72"
-                          gradientUnits="userSpaceOnUse"
-                        >
-                          <stop offset="0%" stop-color="#3B82F6" />
-                          <stop offset="55%" stop-color="#1D4ED8" />
-                          <stop offset="100%" stop-color="#1E3A8A" />
-                        </linearGradient>
-                        <filter
-                          id="ribbonShadow"
-                          x="-15%"
-                          y="-10%"
-                          width="135%"
-                          height="135%"
-                        >
-                          <feDropShadow
-                            dx="2"
-                            dy="5"
-                            stdDeviation="3.5"
-                            flood-color="#1E3A8A"
-                            flood-opacity="0.26"
-                          />
-                        </filter>
-                      </defs>-->
-
                       <g filter="url(#ribbonShadow)">
                         <!-- Upper Pearl Wave -->
                         <path
@@ -525,118 +457,9 @@
               Added smooth hover and focus effects.
             </p>
           </article>
-
-          <!-- Card 5 -->
-          <article class="improvement-card">
-            <div class="improvement-icon icon-indigo" aria-hidden="true">
-              <i class="fa-solid fa-sun"></i>
-            </div>
-            <h3 class="improvement-card-title">Lighting &amp; Glow</h3>
-            <p class="improvement-card-text">
-              Used subtle ambient lighting and glowing effects.
-            </p>
-          </article>
-
-          <!-- Card 6 -->
-          <article class="improvement-card">
-            <!--<div class="improvement-icon icon-pink" aria-hidden="true">
-              <i class="fa-solid fa-sparkles"></i>
-            </div>-->
-            <div class="improvement-icon icon-pink" aria-hidden="true">
-              <i class="fa-solid fa-magic-wand-sparkles"></i>
-            </div>
-            <h3 class="improvement-card-title">Micro Animations</h3>
-            <p class="improvement-card-text">
-              Added floating and smooth movement animations.
-            </p>
-          </article>
+        
         </div>
       </section>
     </main>
-
-    <!-- <script>
-      // Minimal, purposeful UI enhancements
-      document.addEventListener("DOMContentLoaded", () => {
-        // 1. Password visibility toggle helper for BEFORE & AFTER inputs
-        function wirePasswordToggle(inputId, btnId, iconId) {
-          const input = document.getElementById(inputId);
-          const btn = document.getElementById(btnId);
-          const icon = document.getElementById(iconId);
-          if (!input || !btn || !icon) return;
-
-          btn.addEventListener("click", () => {
-            const isHidden = input.type === "password";
-            input.type = isHidden ? "text" : "password";
-            btn.setAttribute("aria-pressed", String(isHidden));
-            btn.setAttribute(
-              "aria-label",
-              isHidden ? "Hide password" : "Show password",
-            );
-            icon.className = isHidden
-              ? "fa-regular fa-eye"
-              : "fa-regular fa-eye-slash";
-          });
-        }
-
-        wirePasswordToggle(
-          "before-password",
-          "toggleBeforePassword",
-          "beforeEyeIcon",
-        );
-        wirePasswordToggle(
-          "after-password",
-          "toggleAfterPassword",
-          "afterEyeIcon",
-        );
-
-        // 2. Optional Light / Dark Clay preview toggle scoped to AFTER stage
-        const afterStage = document.getElementById("afterStage");
-        const clayThemeToggle = document.getElementById("clayThemeToggle");
-        const clayThemeIcon = document.getElementById("clayThemeIcon");
-
-        if (afterStage && clayThemeToggle && clayThemeIcon) {
-          clayThemeToggle.addEventListener("click", () => {
-            const isDark = afterStage.classList.toggle("is-dark");
-            clayThemeIcon.className = isDark
-              ? "fa-solid fa-sun"
-              : "fa-solid fa-moon";
-            clayThemeToggle.setAttribute(
-              "aria-label",
-              isDark
-                ? "Switch to light pastel clay mode"
-                : "Switch to dark clay mode",
-            );
-          });
-        }
-
-        // 3. Graceful demo form submission feedback (prevents page reload, no alert())
-        function wireDemoForm(formId, feedbackId, message) {
-          const form = document.getElementById(formId);
-          const feedback = document.getElementById(feedbackId);
-          if (!form || !feedback) return;
-
-          form.addEventListener("submit", (event) => {
-            event.preventDefault();
-            feedback.textContent = message;
-            feedback.classList.add("is-visible");
-            window.clearTimeout(feedback._hideTimer);
-            feedback._hideTimer = window.setTimeout(() => {
-              feedback.classList.remove("is-visible");
-            }, 3200);
-          });
-        }
-
-        wireDemoForm(
-          "beforeLoginForm",
-          "beforeFeedback",
-          "Traditional flat form submitted (UI preview).",
-        );
-        wireDemoForm(
-          "afterLoginForm",
-          "afterFeedback",
-          "Claymorphism login preview submitted!",
-        );
-      });
-    </script>-->
   </body>
 </html>
