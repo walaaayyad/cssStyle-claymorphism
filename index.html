@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Makeover · From Traditional Login to 3D Claymorphism</title>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 Free CDN for consistent UI & brand icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Main CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <!-- ======================================================================
+         HEADER SECTION
+         ====================================================================== -->
+      <header class="showcase-header">
+        <div class="header-badge">
+          <span class="header-badge-dot" aria-hidden="true"></span>
+          <span>CSS MAKEOVER &middot; UI TRANSFORMATION</span>
+        </div>
+        <h1 class="showcase-title">
+          From Traditional Login to
+          <span class="gradient-highlight">Claymorphism</span>
+        </h1>
+        <p class="showcase-description">
+          Transforming a simple login interface into a soft, playful, and
+          visually engaging experience using modern CSS effects.
+        </p>
+        <div class="header-accent-bar" aria-hidden="true"></div>
+      </header>
+
+      <!-- ======================================================================
+         BEFORE & AFTER VERTICAL COMPARISON SHOWCASE
+         ====================================================================== -->
+      <section
+        class="comparison-stack"
+        aria-label="Before and After Login UI Comparison"
+      >
+        <!-- 1. BEFORE SECTION – TRADITIONAL FLAT LOGIN -->
+        <article
+          class="before-stage-block"
+          aria-labelledby="before-stage-label"
+        >
+          <div class="stage-heading-row">
+            <h2 id="before-stage-label" class="stage-heading">
+              BEFORE (Traditional Login)
+            </h2>
+          </div>
+
+          <div class="before-stage">
+            <div class="flat-card">
+              <div class="flat-header">
+                <h3 class="flat-title">Welcome Back</h3>
+                <p class="flat-subtitle">Sign in to continue</p>
+              </div>
+
+              <form class="flat-form" id="beforeLoginForm" novalidate>
+                <div class="flat-field">
+                  <label class="flat-label" for="before-username"
+                    >Username or Email</label
+                  >
+                  <div class="flat-input-wrap">
+                    <input
+                      class="flat-input"
+                      type="text"
+                      id="before-username"
+                      name="username"
+                      placeholder="Username or Email"
+                      autocomplete="username"
+                    />
+                  </div>
+                </div>
+
+                <div class="flat-field">
+                  <label class="flat-label" for="before-password"
+                    >Password</label
+                  >
+                  <div class="flat-input-wrap">
+                    <input
+                      class="flat-input"
+                      type="password"
+                      id="before-password"
+                      name="password"
+                      placeholder="Password"
+                      autocomplete="current-password"
+                    />
+                    <button
+                      type="button"
+                      class="flat-eye-btn"
+                      id="toggleBeforePassword"
+                      aria-label="Show password"
+                      aria-pressed="false"
+                    >
+                      <i
+                        class="fa-regular fa-eye-slash"
+                        id="beforeEyeIcon"
+                        aria-hidden="true"
+                      ></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flat-options">
+                  <label class="flat-checkbox-label" for="before-remember">
+                    <input
+                      type="checkbox"
+                      id="before-remember"
+                      name="remember"
+                    />
+                    <span>Remember Me</span>
+                  </label>
+                  <a href="#beforeLoginForm" class="flat-link"
+                    >Forgot Password?</a
+                  >
+                </div>
+
+                <button type="submit" class="flat-submit">Login</button>
+              </form>
+
+              <div class="flat-divider">OR CONTINUE WITH</div>
+
+              <div
+                class="flat-socials"
+                role="group"
+                aria-label="Social Login Options"
+              >
+                <button
+                  type="button"
+                  class="flat-social-btn"
+                  aria-label="Continue with Google"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="#4285F4"
+                      d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"
+                    />
+                    <path
+                      fill="#34A853"
+                      d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"
+                    />
+                    <path
+                      fill="#FBBC05"
+                      d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"
+                    />
+                    <path
+                      fill="#EA4335"
+                      d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="flat-social-btn"
+                  style="color: #5865f2"
+                  aria-label="Continue with Discord"
+                >
+                  <i class="fa-brands fa-discord" aria-hidden="true"></i>
+                </button>
+                <button
+                  type="button"
+                  class="flat-social-btn"
+                  style="color: #1877f2"
+                  aria-label="Continue with Facebook"
+                >
+                  <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <p class="flat-footer">
+                Don't have an account? <a href="#beforeLoginForm">Sign Up</a>
+              </p>
+
+              <div
+                id="beforeFeedback"
+                class="demo-feedback demo-feedback--flat"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. AFTER SECTION – 3D CLAYMORPHISM LOGIN (MATCHING REFERENCE IMAGE) -->
+        <article class="after-stage-block" aria-labelledby="after-stage-label">
+          <div class="stage-heading-row">
+            <h2 id="after-stage-label" class="stage-heading">
+              AFTER (3D Claymorphism Login)
+            </h2>
+          </div>
+
+          <div class="after-stage" id="afterStage">
+            <!-- Claymorphism Login Card -->
+            <div class="clay-card">
+              <div class="clay-card-inner">
+                <!-- Top 3D Layered Flame/Wave Ribbon Logo inside Raised Squircle Container -->
+                <div class="clay-mascot-wrap">
+                  <div class="clay-mascot-badge" aria-hidden="true">
+                    <svg xmlns="http://w3.org" width="54" height="54" viewBox="0 0 24 24" fill="#3073fe" aria-hidden="true">
+                    <circle cx="12" cy="7.5" r="3.5" />
+                    <path d="M5 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5v1H5v-1z" />
+                    </svg>
+
+                    <!--
+                    <svg
+                      width="62"
+                      height="62"
+                      viewBox="0 0 80 80"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <defs>
+                        <!- Top Pearl-White Sculpted Ribbon 
+                        <linearGradient
+                          id="ribbonPearl"
+                          x1="36"
+                          y1="8"
+                          x2="62"
+                          y2="38"
+                          gradientUnits="userSpaceOnUse"
+                        >
+                          <stop offset="0%" stop-color="#FFFFFF" />
+                          <stop offset="58%" stop-color="#E6EEFF" />
+                          <stop offset="100%" stop-color="#9EB7F5" />
+                        </linearGradient>
+                        <!- Middle Electric Cyan-to-Royal-Blue Ribbon ->
+                        <linearGradient
+                          id="ribbonMidBlue"
+                          x1="22"
+                          y1="20"
+                          x2="60"
+                          y2="56"
+                          gradientUnits="userSpaceOnUse"
+                        >
+                          <stop offset="0%" stop-color="#60A5FA" />
+                          <stop offset="48%" stop-color="#2563EB" />
+                          <stop offset="100%" stop-color="#1D4ED8" />
+                        </linearGradient>
+                        <!- Bottom Deep Cobalt-to-Azure Ribbon ->
+                        <linearGradient
+                          id="ribbonDeepBlue"
+                          x1="18"
+                          y1="36"
+                          x2="48"
+                          y2="72"
+                          gradientUnits="userSpaceOnUse"
+                        >
+                          <stop offset="0%" stop-color="#3B82F6" />
+                          <stop offset="55%" stop-color="#1D4ED8" />
+                          <stop offset="100%" stop-color="#1E3A8A" />
+                        </linearGradient>
+                        <filter
+                          id="ribbonShadow"
+                          x="-15%"
+                          y="-10%"
+                          width="135%"
+                          height="135%"
+                        >
+                          <feDropShadow
+                            dx="2"
+                            dy="5"
+                            stdDeviation="3.5"
+                            flood-color="#1E3A8A"
+                            flood-opacity="0.26"
+                          />
+                        </filter>
+                      </defs>-->
+
+                      <g filter="url(#ribbonShadow)">
+                        <!-- Upper Pearl Wave -->
+                        <path
+                          d="M39.5 11C37.2 17.5 39.8 23.2 46.8 27.6C53.6 31.8 57.5 36.8 55.4 43.2C61.5 38.4 63.4 30.2 58.6 23.5C54.2 17.4 45.8 14.6 39.5 11Z"
+                          fill="url(#ribbonPearl)"
+                        />
+                        <!-- Center Vibrant Blue Wave -->
+                        <path
+                          d="M27.5 21.5C24.5 29.2 27.8 36.4 36.8 41.8C45.5 47 49.4 53.2 46.2 61.5C54.2 55.6 56.8 45.2 50.6 36.8C44.8 29 34.8 25.8 27.5 21.5Z"
+                          fill="url(#ribbonMidBlue)"
+                        />
+                        <!-- Lower Deep Royal Wave -->
+                        <path
+                          d="M20.5 37.5C18.2 44.5 21.2 50.8 29.2 55.6C36.8 60.2 40.4 65.5 37.8 72.2C44.8 67.2 46.8 58.2 41.4 50.8C36.4 44 27.2 41.2 20.5 37.5Z"
+                          fill="url(#ribbonDeepBlue)"
+                        />
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="clay-header">
+                  <h3 class="clay-title">Welcome Back</h3>
+                  <p class="clay-subtitle">Sign in to continue</p>
+                </div>
+
+                <form class="clay-form" id="afterLoginForm" novalidate>
+                  <!-- Double-Bevel Pill Input 1: Username or Email -->
+                  <div class="clay-field">
+                    <label class="sr-only" for="after-username"
+                      >Username or Email</label
+                    >
+                    <div class="clay-input-rim">
+                      <div class="clay-input-group">
+                        <i
+                          class="fa-regular fa-user clay-input-icon"
+                          aria-hidden="true"
+                        ></i>
+                        <input
+                          class="clay-input"
+                          type="text"
+                          id="after-username"
+                          name="username"
+                          placeholder="Username or Email"
+                          autocomplete="username"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Double-Bevel Pill Input 2: Password with Visibility Toggle -->
+                  <div class="clay-field">
+                    <label class="sr-only" for="after-password">Password</label>
+                    <div class="clay-input-rim">
+                      <div class="clay-input-group">
+                        <i
+                          class="fa-solid fa-lock clay-input-icon"
+                          aria-hidden="true"
+                        ></i>
+                        <input
+                          class="clay-input"
+                          type="password"
+                          id="after-password"
+                          name="password"
+                          placeholder="Password"
+                          autocomplete="current-password"
+                        />
+                        <button
+                          type="button"
+                          class="clay-eye-btn"
+                          id="toggleAfterPassword"
+                          aria-label="Show password"
+                          aria-pressed="false"
+                        >
+                          <i
+                            class="fa-regular fa-eye-slash"
+                            id="afterEyeIcon"
+                            aria-hidden="true"
+                          ></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Remember Me & Forgot Password -->
+                  <div class="clay-options">
+                    <label class="clay-checkbox-wrap" for="after-remember">
+                      <input
+                        class="clay-checkbox"
+                        type="checkbox"
+                        id="after-remember"
+                        name="remember"
+                        checked
+                      />
+                      <span>Remember Me</span>
+                    </label>
+                    <a href="#afterLoginForm" class="clay-forgot-link"
+                      >Forgot Password?</a
+                    >
+                  </div>
+
+                  <!-- 3D Raised Gradient Login Button with Circular Right Arrow Badge -->
+                  <button type="submit" class="clay-submit-btn">
+                    <span>Login</span>
+                    <span class="clay-submit-arrow-badge" aria-hidden="true">
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                  </button>
+                </form>
+
+                <div class="clay-divider">OR CONTINUE WITH</div>
+
+                <!-- 3D Clay Squircle Social Buttons -->
+                <div
+                  class="clay-socials"
+                  role="group"
+                  aria-label="Social Login Options"
+                >
+                  <button
+                    type="button"
+                    class="clay-social-btn"
+                    aria-label="Continue with Google"
+                  >
+                    <svg
+                      width="21"
+                      height="21"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="#4285F4"
+                        d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"
+                      />
+                      <path
+                        fill="#34A853"
+                        d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"
+                      />
+                      <path
+                        fill="#FBBC05"
+                        d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"
+                      />
+                      <path
+                        fill="#EA4335"
+                        d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"
+                      />
+                    </svg>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="clay-social-btn clay-social-btn--discord"
+                    aria-label="Continue with Discord"
+                  >
+                    <i class="fa-brands fa-discord" aria-hidden="true"></i>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="clay-social-btn clay-social-btn--facebook"
+                    aria-label="Continue with Facebook"
+                  >
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <p class="clay-footer">
+                  Don't have an account? <a href="#afterLoginForm">Sign Up</a>
+                </p>
+
+                <div
+                  id="afterFeedback"
+                  class="demo-feedback demo-feedback--clay"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ======================================================================
+         WHAT WE IMPROVED SECTION (6-CARD GRID)
+         ====================================================================== -->
+      <section
+        class="improvements-section"
+        aria-labelledby="improvements-heading"
+      >
+        <div class="improvements-header">
+          <h2 id="improvements-heading" class="improvements-title">
+            What We Improved?
+          </h2>
+          <p class="improvements-desc">
+            Small CSS enhancements can make a big difference in the visual
+            experience.
+          </p>
+        </div>
+
+        <div class="improvements-grid">
+          <!-- Card 1 -->
+          <article class="improvement-card">
+            <div class="improvement-icon icon-blue" aria-hidden="true">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3 class="improvement-card-title">Visual Depth</h3>
+            <p class="improvement-card-text">
+              Transformed flat elements into soft 3D surfaces.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="improvement-card">
+            <div class="improvement-icon icon-purple" aria-hidden="true">
+              <i class="fa-solid fa-cubes"></i>
+            </div>
+            <h3 class="improvement-card-title">Claymorphism Effects</h3>
+            <p class="improvement-card-text">
+              Added realistic inner and outer shadows.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="improvement-card">
+            <div class="improvement-icon icon-lavender" aria-hidden="true">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3 class="improvement-card-title">Modern Colors</h3>
+            <p class="improvement-card-text">
+              Introduced a soft pastel color palette.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="improvement-card">
+            <div class="improvement-icon icon-sky" aria-hidden="true">
+              <i class="fa-solid fa-hand-pointer"></i>
+            </div>
+            <h3 class="improvement-card-title">Interactive Elements</h3>
+            <p class="improvement-card-text">
+              Added smooth hover and focus effects.
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="improvement-card">
+            <div class="improvement-icon icon-indigo" aria-hidden="true">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+            <h3 class="improvement-card-title">Lighting &amp; Glow</h3>
+            <p class="improvement-card-text">
+              Used subtle ambient lighting and glowing effects.
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="improvement-card">
+            <!--<div class="improvement-icon icon-pink" aria-hidden="true">
+              <i class="fa-solid fa-sparkles"></i>
+            </div>-->
+            <div class="improvement-icon icon-pink" aria-hidden="true">
+              <i class="fa-solid fa-magic-wand-sparkles"></i>
+            </div>
+            <h3 class="improvement-card-title">Micro Animations</h3>
+            <p class="improvement-card-text">
+              Added floating and smooth movement animations.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- <script>
+      // Minimal, purposeful UI enhancements
+      document.addEventListener("DOMContentLoaded", () => {
+        // 1. Password visibility toggle helper for BEFORE & AFTER inputs
+        function wirePasswordToggle(inputId, btnId, iconId) {
+          const input = document.getElementById(inputId);
+          const btn = document.getElementById(btnId);
+          const icon = document.getElementById(iconId);
+          if (!input || !btn || !icon) return;
+
+          btn.addEventListener("click", () => {
+            const isHidden = input.type === "password";
+            input.type = isHidden ? "text" : "password";
+            btn.setAttribute("aria-pressed", String(isHidden));
+            btn.setAttribute(
+              "aria-label",
+              isHidden ? "Hide password" : "Show password",
+            );
+            icon.className = isHidden
+              ? "fa-regular fa-eye"
+              : "fa-regular fa-eye-slash";
+          });
+        }
+
+        wirePasswordToggle(
+          "before-password",
+          "toggleBeforePassword",
+          "beforeEyeIcon",
+        );
+        wirePasswordToggle(
+          "after-password",
+          "toggleAfterPassword",
+          "afterEyeIcon",
+        );
+
+        // 2. Optional Light / Dark Clay preview toggle scoped to AFTER stage
+        const afterStage = document.getElementById("afterStage");
+        const clayThemeToggle = document.getElementById("clayThemeToggle");
+        const clayThemeIcon = document.getElementById("clayThemeIcon");
+
+        if (afterStage && clayThemeToggle && clayThemeIcon) {
+          clayThemeToggle.addEventListener("click", () => {
+            const isDark = afterStage.classList.toggle("is-dark");
+            clayThemeIcon.className = isDark
+              ? "fa-solid fa-sun"
+              : "fa-solid fa-moon";
+            clayThemeToggle.setAttribute(
+              "aria-label",
+              isDark
+                ? "Switch to light pastel clay mode"
+                : "Switch to dark clay mode",
+            );
+          });
+        }
+
+        // 3. Graceful demo form submission feedback (prevents page reload, no alert())
+        function wireDemoForm(formId, feedbackId, message) {
+          const form = document.getElementById(formId);
+          const feedback = document.getElementById(feedbackId);
+          if (!form || !feedback) return;
+
+          form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            feedback.textContent = message;
+            feedback.classList.add("is-visible");
+            window.clearTimeout(feedback._hideTimer);
+            feedback._hideTimer = window.setTimeout(() => {
+              feedback.classList.remove("is-visible");
+            }, 3200);
+          });
+        }
+
+        wireDemoForm(
+          "beforeLoginForm",
+          "beforeFeedback",
+          "Traditional flat form submitted (UI preview).",
+        );
+        wireDemoForm(
+          "afterLoginForm",
+          "afterFeedback",
+          "Claymorphism login preview submitted!",
+        );
+      });
+    </script>-->
+  </body>
+</html>
